@@ -2,5 +2,6 @@
   "monitoring_active": false,
   "seen_keys": [],
   "last_weekly_run": "2026-12-04T07:27:38.717068+01:00",
-  "last_monitor_run": "2026-12-06T16:53:34.947220+01:00"
+  "last_monitor_run": "2026-12-06T16:53:34.947220+01:00",
+  "stopped_at": "2026-12-07T02:46:32.039144+01:00"
 }
