@@ -1,7 +1,5 @@
 {
-  "monitoring_active": false,
+  "monitoring_active": true,
   "seen_keys": [],
-  "last_weekly_run": "2026-12-10T22:29:44.901613+01:00",
-  "last_monitor_run": "2026-12-14T04:55:08.463806+01:00",
-  "stopped_at": "2026-12-14T09:55:05.769122+01:00"
+  "last_weekly_run": "2026-12-17T12:58:55.135211+01:00"
 }
